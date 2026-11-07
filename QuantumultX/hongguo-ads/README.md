@@ -29,11 +29,11 @@
 
 ### MAIN 分支规则链接
 
-https://raw.githubusercontent.com/ShayneWalker/rule/refs/heads/main/QuantumultX/hongguo-ads/hongguo-ads.list
+https://raw.githubusercontent.com/GooseAgentAI/ProxyRule/refs/heads/main/QuantumultX/hongguo-ads/hongguo-ads.list
 
 ### MAIN 分支 CDN
 
-https://cdn.jsdelivr.net/gh/ShayneWalker/rule@main/QuantumultX/hongguo-ads/hongguo-ads.list
+https://cdn.jsdelivr.net/gh/GooseAgentAI/ProxyRule@main/QuantumultX/hongguo-ads/hongguo-ads.list
 
 以上链接均指向 `main` 分支。首次使用时需能成功下载规则文件；CDN 可能存在缓存延迟。
 
@@ -43,13 +43,13 @@ https://cdn.jsdelivr.net/gh/ShayneWalker/rule@main/QuantumultX/hongguo-ads/hongg
 
 ```ini
 [filter_remote]
-https://raw.githubusercontent.com/ShayneWalker/rule/refs/heads/main/QuantumultX/hongguo-ads/hongguo-ads.list, tag=红果广告拦截, force-policy=reject, enabled=true
+https://raw.githubusercontent.com/GooseAgentAI/ProxyRule/refs/heads/main/QuantumultX/hongguo-ads/hongguo-ads.list, tag=红果广告拦截, force-policy=reject, enabled=true
 ```
 
 也可以使用 CDN 地址，与 Raw 方式任选一条：
 
 ```ini
-https://cdn.jsdelivr.net/gh/ShayneWalker/rule@main/QuantumultX/hongguo-ads/hongguo-ads.list, tag=红果广告拦截, force-policy=reject, enabled=true
+https://cdn.jsdelivr.net/gh/GooseAgentAI/ProxyRule@main/QuantumultX/hongguo-ads/hongguo-ads.list, tag=红果广告拦截, force-policy=reject, enabled=true
 ```
 
 规则文件内已指定 `reject`；订阅行中的 `force-policy=reject` 用于统一指定该资源的策略。保存后更新该分流资源，确认下载成功且资源已启用。

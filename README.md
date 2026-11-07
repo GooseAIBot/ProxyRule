@@ -1,4 +1,4 @@
-# rule
+# ProxyRule
 
 代理软件规则仓库，按代理软件和规则名称分类维护。当前提供 Surge 和 Quantumult X 的红果短剧、红果漫剧广告域名拦截规则。
 
@@ -23,7 +23,7 @@
 ## 项目结构
 
 ```text
-rule/
+ProxyRule/
 ├── README.md
 ├── Surge/
 │   └── hongguo-ads/

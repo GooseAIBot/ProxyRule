@@ -29,11 +29,11 @@
 
 ### MAIN 分支规则链接
 
-https://raw.githubusercontent.com/ShayneWalker/rule/refs/heads/main/Surge/hongguo-ads/hongguo-ads.list
+https://raw.githubusercontent.com/GooseAgentAI/ProxyRule/refs/heads/main/Surge/hongguo-ads/hongguo-ads.list
 
 ### MAIN 分支 CDN
 
-https://cdn.jsdelivr.net/gh/ShayneWalker/rule@main/Surge/hongguo-ads/hongguo-ads.list
+https://cdn.jsdelivr.net/gh/GooseAgentAI/ProxyRule@main/Surge/hongguo-ads/hongguo-ads.list
 
 ### 远程订阅
 
@@ -41,14 +41,14 @@ https://cdn.jsdelivr.net/gh/ShayneWalker/rule@main/Surge/hongguo-ads/hongguo-ads
 
 ```ini
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/ShayneWalker/rule/refs/heads/main/Surge/hongguo-ads/hongguo-ads.list,REJECT
+RULE-SET,https://raw.githubusercontent.com/GooseAgentAI/ProxyRule/refs/heads/main/Surge/hongguo-ads/hongguo-ads.list,REJECT
 # 下方保留原有分流规则和 FINAL 规则
 ```
 
 也可改用 CDN 地址，以下规则与上面的 Raw 规则任选一条，无需同时添加：
 
 ```ini
-RULE-SET,https://cdn.jsdelivr.net/gh/ShayneWalker/rule@main/Surge/hongguo-ads/hongguo-ads.list,REJECT
+RULE-SET,https://cdn.jsdelivr.net/gh/GooseAgentAI/ProxyRule@main/Surge/hongguo-ads/hongguo-ads.list,REJECT
 ```
 
 首次使用时需能成功下载规则文件；CDN 可能存在缓存延迟。以上链接均指向 `main` 分支。
