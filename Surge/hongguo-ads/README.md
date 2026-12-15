@@ -4,12 +4,12 @@
 
 ## 规则功能
 
-当前文件包含 22 条规则，覆盖以下域名组：
+当前文件包含 28 条规则，覆盖以下域名组：
 
 | 域名组 | 规则内容与用途 |
 | --- | --- |
 | 穿山甲广告联盟（Pangle） | 匹配 `pangolin-sdk-toutiao.com`、`pangolin-sdk-toutiao-b.com`、`pglstatp-toutiao.com` 及文件中列出的接口域名。 |
-| 字节广告投放与配置 | 匹配部分 `ads*-normal*.zijieapi.com` 和 `p6-ad-sign.byteimg.com`、`p9-ad-sign.byteimg.com` 域名。 |
+| 字节广告投放与配置 | 匹配部分 `ads*-normal*.zijieapi.com`（含 `-normal-lf` 变体）以及 `ad-sign.byteimg.com`、`flow-imagex-sign.byteimg.com` 广告素材图域名。 |
 | SDK 相关接口 | 匹配文件中列出的 `snssdk.com` 等接口域名；这些接口可能同时承载其他功能。 |
 
 规则采用两种匹配方式：
