@@ -12,10 +12,11 @@
 | 字节广告投放与配置 | 匹配部分 `ads*-normal*.zijieapi.com`（含 `-normal-lf` 变体）以及 `ad-sign.byteimg.com`、`flow-imagex-sign.byteimg.com` 广告素材图域名。 |
 | SDK 相关接口 | 匹配文件中列出的 `snssdk.com` 等接口域名；这些接口可能同时承载其他功能。 |
 
-规则采用两种匹配方式：
+规则采用三种匹配方式：
 
 - `DOMAIN`：只匹配指定域名。
 - `DOMAIN-SUFFIX`：匹配指定域名及其所有子域名。
+- `DOMAIN-KEYWORD`：匹配域名中包含指定关键字的任何主机，用于覆盖动态编号前缀（如 `p3-ad-sign.byteimg.com`）。
 
 规则集本身不指定处理策略。通过 `RULE-SET` 引用并指定 `REJECT` 后，Surge 才会拒绝匹配的请求。此方案只做域名拦截，无需为它启用 HTTPS 解密（MITM）、安装证书或添加脚本。
 

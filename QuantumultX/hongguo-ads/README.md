@@ -4,18 +4,19 @@
 
 ## 规则功能
 
-当前文件包含 22 条规则，覆盖以下域名组：
+当前文件包含 28 条规则，覆盖以下域名组：
 
 | 域名组 | 覆盖内容 |
 | --- | --- |
 | 穿山甲广告联盟（Pangle） | 文件中列出的 `pangolin-sdk-toutiao.com` 等域名及接口。 |
-| 字节广告投放与配置 | 部分 `ads*-normal*.zijieapi.com` 及 `byteimg.com` 广告域名。 |
+| 字节广告投放与配置 | 部分 `ads*-normal*.zijieapi.com`（含 `-normal-lf` 变体）及 `ad-sign.byteimg.com`、`flow-imagex-sign.byteimg.com` 广告素材图域名。 |
 | SDK 接口 | 文件中列出的 `snssdk.com` 等接口，可能同时承载其他功能。 |
 
-规则采用两种匹配方式：
+规则采用三种匹配方式：
 
 - `host`：只匹配指定域名，使用 `reject` 策略拒绝请求。
 - `host-suffix`：匹配指定域名及其所有子域名，使用 `reject` 策略拒绝请求。
+- `host-keyword`：匹配域名中包含指定关键字的任何主机，用于覆盖动态编号前缀（如 `p3-ad-sign.byteimg.com`）。
 
 本规则只做域名分流拦截，无需开启 MITM、安装证书、添加重写或脚本，也无需资源解析器转换。
 

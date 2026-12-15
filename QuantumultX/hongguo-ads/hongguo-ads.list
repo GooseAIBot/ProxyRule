@@ -12,8 +12,18 @@ host,log-api.pangolin-sdk-toutiao.com,reject
 # 字节广告投放 / 配置及 SDK 接口
 host-suffix,ads3-normal.zijieapi.com,reject
 host-suffix,ads5-normal.zijieapi.com,reject
-host,p6-ad-sign.byteimg.com,reject
-host,p9-ad-sign.byteimg.com,reject
+# -lf 变体：当前红果版本实际请求的地址。host-suffix 无法匹配 ads3-normal-lf 这类
+# 连字符前缀（它不是 ads3-normal.zijieapi.com 的子域），必须用 host 精确匹配。
+host,ads0-normal-lf.zijieapi.com,reject
+host,ads1-normal-lf.zijieapi.com,reject
+host,ads2-normal-lf.zijieapi.com,reject
+host,ads3-normal-lf.zijieapi.com,reject
+host,ads4-normal-lf.zijieapi.com,reject
+host,ads5-normal-lf.zijieapi.com,reject
+# 广告素材图：pN-ad-sign / pN-flow-imagex-sign.byteimg.com，N 为动态编号。
+# 必须用 host-keyword 才能覆盖 p3/p6/p9/p11/p26 等所有编号（host-suffix 匹配不到）。
+host-keyword,ad-sign.byteimg,reject
+host-keyword,flow-imagex-sign.byteimg,reject
 host,ads0-normal-lq.zijieapi.com,reject
 host,ads1-normal-lq.zijieapi.com,reject
 host,ads2-normal-lq.zijieapi.com,reject
